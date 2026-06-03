@@ -22,9 +22,9 @@
     @localfile: ?defaultpath\AVsitter\AVsitter2\Utilities\?@name.lsl
 
     Put this script in PMAC object
-    It will delete it self after finish
+    It will delete itself after finish
     Copy results from chat into AVpos in the object
-    Remove anything started ~~~
+    Remove anything starting with ~~~
     Remove any old script related to PMAC
     Remove .menuxxxx notecards
     Copy AVsitter scripts into it
@@ -45,7 +45,7 @@ Out(integer level, string out)
 {
     if (verbose >= level)
     {
-        llOwnerSay(llGetScriptName() + "[" + version + "] " + out);
+        llOwnerSay(llGetScriptName() + " [" + version + "] " + out);
     }
 }
 
@@ -148,7 +148,7 @@ dumpList()
             Readout_Say(llList2String(aniList2, i));
             i++;
         }
-         Readout_Say("");
+        Readout_Say("");
         c = llGetListLength(posList2);
         i = 0;
         while (i < c)
@@ -262,7 +262,8 @@ default
                                 aniList2 += "MENU "+ llGetSubString(notecard_name, llSubStringIndex(notecard_name, " ") + 1, 9999);
                             }
 
-                            aniList2 += cmd + " " + llList2String(parts, 0)+"|"+llList2String(parts, 5);
+                            //aniList2 += cmd + " " + llList2String(parts, 0)+"|"+llList2String(parts, 5);
+                            aniList2 += cmd + " " + llList2String(parts, 5)+"|"+llList2String(parts, 7);
                             rot = llList2Rot(parts, 7);
                             posList2 += "{"+llList2String(parts, 0)+"}"+llList2String(parts, 6)+""+FormatVector(llRot2Euler(rot)*RAD_TO_DEG);
                         }

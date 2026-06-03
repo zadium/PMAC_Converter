@@ -1,25 +1,14 @@
 /**
  * PMAC-converter - Convert PMAC version notecards to AVsitter format
  *
- * This Source Code Form is subject to the terms of the Mozilla Public
- * License, v. 2.0. If a copy of the MPL was not distributed with this
- * file, You can obtain one at http://mozilla.org/MPL/2.0/.
- *
- * Copyright © the AVsitter Contributors (http://avsitter.github.io)
- * AVsitter™ is a trademark. For trademark use policy see:
- * https://avsitter.github.io/TRADEMARK.mediawiki
- *
- * Please consider supporting continued development of AVsitter and
- * receive automatic updates and other benefits! All details and user
- * instructions can be found at http://avsitter.github.io
- *
  * Based on AVsitter2 MLP converter
  *
  */
-  /**
+/**
+    @name: PMAC-Converter
     @author: Zai Dium
     @name: PMAC-Converter
-    @localfile: ?defaultpath\AVsitter\AVsitter2\Utilities\?@name.lsl
+    @localfile: ?defaultpath\PMAC_Converter\@name.lsl
 
     Put this script in PMAC object
     It will delete itself after finish
@@ -29,9 +18,8 @@
     Remove .menuxxxx notecards
     Copy AVsitter scripts into it
     Enjoy
- */
+*/
 
-string product = "AVsitter2 PMAC converter";
 string version = "1.0";
 string notecard_basename = "AVpos";
 string notecard_name;

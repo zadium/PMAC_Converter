@@ -1,17 +1,27 @@
 # PMAC Converter To AvSitter
 
-Put this script in PMAC object
+##
 
-It will delete it self after finish
+Put this script in the PMAC object
 
-Copy results from chat into AVpos in the object
+It will delete itself after finishing
 
-Remove anything started ~~~
+Copy results from chat into the AVpos notecard in the object
+
+Remove anything starting with ~~~
 
 Remove any old script related to PMAC
 
 Remove .menuxxxx notecards
 
-Copy AVsitter scripts into it
+Copy AVsitter scripts into the object
 
 Enjoy
+
+## Notice
+
+It doesn't use OSSL functions, safe for sims that don't have this function enabled
+
+## See Also
+
+[Typhartez's PMAC Converter](https://codeberg.org/typhartez/pmac2avsitter)
